@@ -12,6 +12,9 @@ Was ist vorhanden?
 * Erstes Programm: Terminal
 * Ingame Kryptowährung Morphcoin
 * Hacker-Attacke: Bruteforce
+* weiteres...
+
+Änderungen nicht ausgeschlossen.
 
 ### Pre-Alpha 2.0
 Zur zeit ist geplant:
