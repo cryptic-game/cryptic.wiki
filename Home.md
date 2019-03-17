@@ -17,11 +17,11 @@ Was ist vorhanden?
 Zur zeit ist geplant:
 
 * PC mit Hardware
-* Menüfeld
+* Menüfeld von dem der PC gestartet wird
 * PC Starten, Ausschalten
 * Netzwerk weiter ausbauen
-* Hacker-Attacken hinzufügen
-* Bruteforce Attack anpassen
+* weitere Hacker-Attacke hinzufügen
+* Bruteforce Attack verbessern
 
 ## Weiteres
 * tips and tricks
