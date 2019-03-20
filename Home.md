@@ -16,15 +16,18 @@ Was ist vorhanden?
 ### Pre-Alpha 2.0
 Zur zeit ist geplant:
 
-* PC mit Hardware
-* Menüfeld von dem der PC gestartet wird
-* PC Starten, Ausschalten
-* Netzwerk weiter ausbauen
-* weitere Hacker-Attacke hinzufügen
-* Bruteforce Attack verbessern
-* weiteres...
+* Computerhardware / Ein erster minimal Start-PC / Frontend/Backend
+* Netzwerkausbauen (noch in klärung), planung zb UUID durch IP ersetzen / Backend
+* neue Hacker-Attack und/oder vorhandene ausbauen / Backend / Frontend
+* Terminal weiter ausbauen
+* Fenster: Kryptominer generiert MC / Frontend/Backend
+* Fenster: Wallet zeigt dein Kontostand / Frontend
+* Fenster: Firewall schützt vor angriffen / Frontend/Backend
+* Menüfeld (Bereich zum PC Starten, Spieleinstellungen, etc)
+* Computer Ausschalten + Starten / Frontend
+* Fenster: Dateimanager mit einer Ordnerebene / Frontend
 
-Änderungen nicht ausgeschlossen.
+Änderungen sind nicht ausgeschlossen
 
 ## Weiteres
 * tips and tricks
