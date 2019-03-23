@@ -6,9 +6,9 @@ In this wiki you will find all around cryptic:
 Was ist vorhanden?
 
 * Login und Registierung
-* Desktop mit Taskleiste und Startemenü
+* Desktop mit Taskleiste und Startmenü
 * Icons auf Desktop verschiebbar
-* Programmfenster verschieben, minimieren, maximieren, schließen
+* Programmfenster öffnen, verschieben, minimieren, maximieren, schließen
 * Erstes Programm: Terminal
 * Ingame Kryptowährung Morphcoin
 * Hacker-Attacke: Bruteforce
@@ -17,15 +17,14 @@ Was ist vorhanden?
 Zur zeit ist geplant:
 
 * Computerhardware / Ein erster minimal Start-PC / Frontend/Backend
-* Netzwerkausbauen (noch in klärung), planung zb UUID durch IP ersetzen / Backend
 * neue Hacker-Attack und/oder vorhandene ausbauen / Backend / Frontend
 * Terminal weiter ausbauen
-* Fenster: Kryptominer generiert MC / Frontend/Backend
-* Fenster: Wallet zeigt dein Kontostand / Frontend
-* Fenster: Firewall schützt vor angriffen / Frontend/Backend
+* Fenster: Kryptominer generiert MC / Frontend / Backend
+* Fenster: Wallet zeigt dein Kontostand an / Frontend
+* Fenster: Firewall schützt vor angriffen / Frontend / Backend
 * Menüfeld (Bereich zum PC Starten, Spieleinstellungen, etc)
-* Computer Ausschalten + Starten / Frontend
-* Fenster: Dateimanager mit einer Ordnerebene / Frontend
+* Computerbildschirm Ausschalten + Starten / Frontend
+* Fenster: Dateimanager mit einer Ordnerebene (Partition) / Frontend
 
 Änderungen sind nicht ausgeschlossen
 
