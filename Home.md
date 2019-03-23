@@ -26,7 +26,7 @@ Zur zeit ist geplant:
 
 Änderungen sind nicht ausgeschlossen
 
-## Vorausplanung für Pre-Alpha 3.0:
+## Vorausplanung Pre-Alpha 3.0
 - Markt für Hardwareteile mit kleiner Auswahl
 - Internetprovider implementieren
 - Hacker-Attacken hinzufügen/ausbauen
