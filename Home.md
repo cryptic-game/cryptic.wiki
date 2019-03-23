@@ -14,15 +14,15 @@ Was ist vorhanden?
 
 ### Pre-Alpha 2.0
 Zur zeit ist geplant:
-* NEU: Computerhardware / Ein erster minimal Start-PC / Frontend/Backend
-* Anpassung: neue Hacker-Attack und/oder vorhandene ausbauen / Backend / Frontend
+* NEU: Computerhardware / Ein erster minimal Start-PC (Frontend/Backend)
+* Anpassung: neue Hacker-Attack und/oder vorhandene ausbauen (Backend/Frontend)
 * Anpassung: Terminal weiter ausbauen
-* NEU: Fenster: Kryptominer generiert MC / Frontend / Backend
-* NEU: Fenster: Wallet zeigt dein Kontostand an / Frontend
-* NEU: Fenster: Firewall schützt vor angriffen / Frontend / Backend
-* NEU: Menüfeld (Bereich zum PC Starten, Spieleinstellungen, etc)
-* NEU: Computerbildschirm Ausschalten + Starten / Frontend
-* NEU: Fenster: Dateimanager mit einer Ordnerebene (Partition) / Frontend
+* NEU: Fenster: Kryptominer generiert MC (Frontend/Backend)
+* NEU: Fenster: Wallet zeigt dein Kontostand an (Frontend)
+* NEU: Fenster: Firewall schützt vor angriffen (Frontend/Backend)
+* NEU: Menüfeld (Bereich zum PC Starten, Spieleinstellungen, etc) (Frontend)
+* NEU: Computerbildschirm Ausschalten + Starten (Frontend)
+* NEU: Fenster: Dateimanager mit einer Ordnerebene (Partition) (Frontend)
 
 Änderungen sind nicht ausgeschlossen
 
