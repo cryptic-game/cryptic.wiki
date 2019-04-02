@@ -19,15 +19,15 @@ Was ist vorhanden in der Startversion?
 * NEU: Computerhardware / Ein erster minimal Start-PC (Frontend/Backend)
 * Anpassung: neue Hacker-Attack und/oder vorhandene ausbauen (Backend/Frontend)
 * Anpassung: Terminal weiter ausbauen
-* Anpassung: Taskleiste weiter ausbauen
-* NEU: Fenster: Kryptominer generiert MC (Frontend/Backend)
+* Anpassung: Taskleiste Funktionen weiter ausbauen
+* NEU: Fenster: CPU-Kryptominer generiert MC (Frontend/Backend)
 * NEU: Fenster: Wallet zeigt dein Kontostand an (Frontend)
-* NEU: Fenster: Firewall schützt vor angriffen (Frontend/Backend)
+* NEU: Fenster: Firewall schützt vor Angriffen (Frontend/Backend)
 * NEU: Menüfeld (Bereich zum PC Starten, Spieleinstellungen, etc) (Frontend)
 * NEU: Computerbildschirm Ausschalten + Starten (Frontend)
 * NEU: Fenster: Dateimanager mit einer Ordnerebene (Partition) (Frontend)
 
-Änderungen sind nicht ausgeschlossen.
+Änderungen nicht ausgeschlossen.
 
 ## Vorausplanung Pre-Alpha 3.0
 * NEU: Markt für Hardwareteile mit kleiner Auswahl
@@ -37,6 +37,17 @@ Was ist vorhanden in der Startversion?
 * NEU: Wenn möglich kleinen Strategiebaum entwickeln
 * NEU: erste Sounds implementieren (zu klären: Welche?)
 * NEU: Profilseite Ingame
+* weiteres...?
+
+Änderungen wahrscheinlich.
+
+## Vorausplanung Pre-Alpha 4.0 (Nur Planung)
+* Anpassen: Markt für Hardwareteile weiter ausbauen, mehr Auswahl
+* Anpassen: Internetprovider weiter ausbauen
+* NEU/Anpassung: Hacker-Attacken hinzufügen/ausbauen
+* Anpassung: Terminal weiter ausbauen
+* NEU: Software muss zuvor installiert werden
+* NEU: Downloadmanager
 * weiteres...?
 
 Änderungen wahrscheinlich.
