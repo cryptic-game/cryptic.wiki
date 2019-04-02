@@ -46,8 +46,8 @@ Was ist vorhanden in der Startversion?
 * Anpassen: Internetprovider weiter ausbauen
 * NEU/Anpassung: Hacker-Attacken hinzufügen/ausbauen
 * Anpassung: Terminal weiter ausbauen
-* NEU: Software muss zuvor installiert werden
-* NEU: Downloadmanager
+* *NEU: Software muss zuvor installiert werden
+* *NEU: Downloadmanager
 * weiteres...?
 
 Änderungen wahrscheinlich.
