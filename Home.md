@@ -21,6 +21,7 @@ Was ist vorhanden in der Startversion?
 * Anpassung: Terminal weiter ausbauen
 * Anpassung: Taskleiste Funktionen weiter ausbauen
 * NEU: Fenster: CPU-Kryptominer generiert MC (Frontend/Backend)
+* NEU: Fenster: Minimaler Taskmanager, zeigt beanspruchte Systemleistung an
 * NEU: Fenster: Wallet zeigt dein Kontostand an (Frontend)
 * NEU: Fenster: Firewall schützt vor Angriffen (Frontend/Backend)
 * NEU: Menüfeld (Bereich zum PC Starten, Spieleinstellungen, etc) (Frontend)
